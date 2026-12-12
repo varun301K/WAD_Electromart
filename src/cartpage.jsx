@@ -1,5 +1,5 @@
 
-import "./CartPage.css";
+import "./cartpage.css";
 
 function CartPage({ cart, onBack, onQuantityChange, onRemove, onCheckout }) {
   const formatPrice = (price) =>
